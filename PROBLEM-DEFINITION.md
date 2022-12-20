@@ -49,6 +49,21 @@ IDENTIFY CONSTRAINTS
 |Basic mechanism |Constraint|
 
 
+3.5 IDENTIFICATION OF FUNCTIONS
+
+
+|||
+|------|----|
+	
+Sensing| Automatic
+Processing
+(interface system)|Automatic
+Covering|Automatic
+	
+
+
+
+
 
 
 
