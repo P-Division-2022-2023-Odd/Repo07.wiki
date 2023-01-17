@@ -16,12 +16,16 @@
 
 # CIRCUIT DIAGRAM:
 ## SUBSYSTEM 1:
+![s1](https://user-images.githubusercontent.com/119428972/212836748-99248229-a63d-4d89-bc91-1f4b959d15b9.png)
 
 ## SUBSYSTEM 2:
+![s2](https://user-images.githubusercontent.com/119428972/212836804-f84404c2-ae64-487a-8c5d-ffab7b2b4959.png)
 
 ## SUBSYSTEM 3:
+![s3](https://user-images.githubusercontent.com/119428972/212836830-5c395340-1bde-4f99-9dbd-dcf9eaac1774.png)
 
 ## SUBSYSTEM 4:
+![s3](https://user-images.githubusercontent.com/119428972/212836845-de3c5927-107a-4cf5-8992-993180b78258.png)
 
 ### FULL CIRCUIT:
-![CIRCUIT DIAGRAM 1](https://user-images.githubusercontent.com/119475346/212592377-74f0f47a-a602-479d-8b7b-59a71eb77a1b.JPG)
+![s5](https://user-images.githubusercontent.com/119428972/212836867-b35b9851-febf-4ed9-91e0-10d4d6cb1d5a.png)
